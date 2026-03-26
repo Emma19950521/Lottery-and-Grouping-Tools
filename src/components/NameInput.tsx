@@ -80,9 +80,7 @@ export default function NameInput({ onNamesUpdate, currentNames }: NameInputProp
   };
 
   const clearAll = () => {
-    if (confirm('確定要清除所有名單嗎？')) {
-      onNamesUpdate([]);
-    }
+    onNamesUpdate([]);
   };
 
   return (
